@@ -1,0 +1,13 @@
+def calculate_change(bill_amount, amount_paid):
+    """Calculates and returns the change to be given back"""
+    change = amount_paid - bill_amount
+    return change
+
+# Data from the story
+total_bill = 2.50
+paid_amount = 4.00
+
+# Calling the function and storing the result
+returned_money = calculate_change(total_bill, paid_amount)
+
+print(f"The shopkeepershould return: ${returned_money:.2f}")
